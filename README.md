@@ -1,0 +1,98 @@
+<p align="center">
+  <img src="imagens/banner.jpg" alt="Despertar: cada treino é uma missão, cada carga te leva ao próximo rank" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.5.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_2.5-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 2.5"></a>
+  <img src="https://img.shields.io/badge/Android-10_ou_mais_novo-7FD4FF?style=for-the-badge&labelColor=0A1428" alt="Android 10 ou mais novo">
+  <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-C08BFF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A1428" alt="Kotlin e Jetpack Compose">
+</p>
+
+<p align="center">
+  App de musculação em forma de RPG. Você cumpre a missão do dia, ganha XP, sobe de rank<br>
+  e compara sua força com a dos amigos. <b>Faltou? O Sistema cobra.</b>
+</p>
+
+---
+
+## ⚔️ Ranks
+
+Todo mundo começa no **E**, com 0 XP. Até o S, o que conta é constância. Depois do S, só a força abre o SS e o SSS.
+
+<table align="center">
+  <tr align="center">
+    <td><img src="imagens/rank-d.png" width="96" alt="Rank D"></td>
+    <td><img src="imagens/rank-c.png" width="96" alt="Rank C"></td>
+    <td><img src="imagens/rank-b.png" width="96" alt="Rank B"></td>
+    <td><img src="imagens/rank-a.png" width="96" alt="Rank A"></td>
+    <td><img src="imagens/rank-s.png" width="96" alt="Rank S"></td>
+    <td><img src="imagens/rank-ss.png" width="96" alt="Rank SS"></td>
+    <td><img src="imagens/rank-sss.png" width="96" alt="Rank SSS"></td>
+  </tr>
+  <tr align="center">
+    <td>4.000 XP</td><td>12.000 XP</td><td>26.000 XP</td><td>50.000 XP</td><td>85.000 XP</td><td>Força</td><td>Força</td>
+  </tr>
+</table>
+
+| Carga máxima, em vezes o peso do corpo | Supino | Agachamento | Terra |
+|:--|:-:|:-:|:-:|
+| **SS** | 1,5× | 2× | 2,5× |
+| **SSS** | 2× | 2,5× | 3× |
+
+<p align="center">
+  <img src="imagens/subida-de-rank.gif" alt="Animações de subida para os ranks D, A e S" width="640"><br>
+  <sub>Subida para o D, o A e o S. Cada uma é sorteada na hora e nunca se repete igual.</sub>
+</p>
+
+## 📱 Por dentro
+
+<table>
+  <tr align="center">
+    <td width="25%"><img src="imagens/missao.png" alt="Missão do dia com contagem regressiva"></td>
+    <td width="25%"><img src="imagens/aquecimento.png" alt="Aquecimento com bonecos animados"></td>
+    <td width="25%"><img src="imagens/treino.png" alt="Registro das séries do treino"></td>
+    <td width="25%"><img src="imagens/reconhecimento.png" alt="Comparação entre dois jogadores"></td>
+  </tr>
+  <tr align="center">
+    <td><b>Missão do dia</b></td><td><b>Aquecimento</b></td><td><b>Treino</b></td><td><b>Reconhecimento</b></td>
+  </tr>
+</table>
+
+- 🎯 **Missão do dia** com tempo restante até a meia-noite. Perder um treino zera a sequência e custa XP.
+- 🏋️ **Plano sob medida** para seu objetivo, sua ênfase e seus dias, com mais de 200 exercícios.
+- 📈 **Progressão automática:** o app sugere a carga da próxima vez e calcula o descanso.
+- 🔄 **Treino novo quando satura:** depois de 30 treinos, ele oferece três planos diferentes.
+- 🔥 **Aquecimento de cada treino,** com o movimento animado.
+- 🧠 **Estudo** com cronômetro que percebe quando você sai do app.
+- 💧 **Água, sono, passos e cardio,** com dados do Samsung Health pelo Health Connect.
+- 🟣 **Aura roxa** depois de 100 dias sem falta.
+
+<p align="center">
+  <img src="imagens/aquecimento.gif" alt="Os 22 movimentos do aquecimento animados" width="420">
+</p>
+
+## 🤝 Reconhecimento de jogador
+
+Encontrou um amigo que também usa? Um mostra o QR code, o outro escaneia, e o app compara rank, atributos, cargas e volume por músculo, no total e em relação ao peso do corpo.
+
+O código vale 5 minutos, funciona sem internet e **nada do outro jogador fica salvo**.
+
+## 📥 Como instalar
+
+1. No celular, baixe o [**Despertar-2.5.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.5.apk).
+2. Abra o arquivo e, se o Android pedir, permita instalar apps dessa fonte.
+3. Preencha seus dados e aceite o chamado.
+
+**Para atualizar:** abra a aba **Status** e toque em **Atualizar**. Seus dados continuam no celular.
+
+## 🔒 Privacidade
+
+- Seus treinos e medidas ficam no seu celular. Não há conta nem cadastro online.
+- A câmera só lê o QR code. Nenhuma imagem é gravada ou enviada.
+- A previsão do tempo é opcional e usa só a sua região aproximada.
+
+## 🛠️ Feito com
+
+Kotlin · Jetpack Compose · Room · Health Connect · CameraX · ZXing
+
+<p align="center"><sub>Projeto pessoal, feito para treinar com os amigos.</sub></p>
