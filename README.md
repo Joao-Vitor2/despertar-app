@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.0.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_3.0-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 3.0"></a>
+  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.1.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_3.1-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 3.1"></a>
   <img src="https://img.shields.io/badge/Android-10_ou_mais_novo-7FD4FF?style=for-the-badge&labelColor=0A1428" alt="Android 10 ou mais novo">
   <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-C08BFF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A1428" alt="Kotlin e Jetpack Compose">
 </p>
@@ -62,6 +62,7 @@ Todo mundo começa no **E**, com 0 XP. Até o S, o que conta é constância. Dep
 - 📅 **Meta semanal:** treine nos dias que quiser, de segunda a domingo. Ficar abaixo da meta zera a sequência e custa XP. Um treino extra dá bônus.
 - 🏋️ **Plano sob medida** para seu objetivo, sua ênfase e seus dias, com 269 exercícios.
 - 📈 **Progressão automática:** o app sugere a carga da próxima vez e calcula o descanso.
+- ⏱️ **Cronômetro nas séries de tempo,** como prancha: inicie, pare e o valor entra sozinho.
 - 🔄 **Treino novo quando satura:** depois de 30 treinos, ele oferece três planos diferentes.
 - 🤸 **Calistenia:** 55 exercícios com o peso do corpo, da flexão aberta ao muscle-up, para treinar em casa.
 - 🔥 **Aquecimento de cada treino,** com o movimento animado.
@@ -95,7 +96,7 @@ O código vale 5 minutos, funciona sem internet e **nada do outro jogador fica s
 
 ## 📥 Como instalar
 
-1. No celular, baixe o [**Despertar-3.0.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.0.apk).
+1. No celular, baixe o [**Despertar-3.1.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.1.apk).
 2. Abra o arquivo e, se o Android pedir, permita instalar apps dessa fonte.
 3. Preencha seus dados e aceite o chamado.
 
