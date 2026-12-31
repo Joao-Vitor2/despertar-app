@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.5.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_2.5-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 2.5"></a>
+  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.6.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_2.6-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 2.6"></a>
   <img src="https://img.shields.io/badge/Android-10_ou_mais_novo-7FD4FF?style=for-the-badge&labelColor=0A1428" alt="Android 10 ou mais novo">
   <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-C08BFF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A1428" alt="Kotlin e Jetpack Compose">
 </p>
@@ -59,16 +59,18 @@ Todo mundo começa no **E**, com 0 XP. Até o S, o que conta é constância. Dep
 </table>
 
 - 🎯 **Missão do dia** com tempo restante até a meia-noite. Perder um treino zera a sequência e custa XP.
-- 🏋️ **Plano sob medida** para seu objetivo, sua ênfase e seus dias, com mais de 200 exercícios.
+- 🏋️ **Plano sob medida** para seu objetivo, sua ênfase e seus dias, com 264 exercícios.
 - 📈 **Progressão automática:** o app sugere a carga da próxima vez e calcula o descanso.
 - 🔄 **Treino novo quando satura:** depois de 30 treinos, ele oferece três planos diferentes.
+- 🤸 **Calistenia:** 50 exercícios com o peso do corpo, da flexão aberta ao muscle-up, para treinar em casa.
 - 🔥 **Aquecimento de cada treino,** com o movimento animado.
 - 🧠 **Estudo** com cronômetro que percebe quando você sai do app.
 - 💧 **Água, sono, passos e cardio,** com dados do Samsung Health pelo Health Connect.
 - 🟣 **Aura roxa** depois de 100 dias sem falta.
 
 <p align="center">
-  <img src="imagens/aquecimento.gif" alt="Os 22 movimentos do aquecimento animados" width="420">
+  <img src="imagens/calistenia.gif" alt="Doze exercícios de calistenia animados, como pistol, muscle-up e dragon flag" width="560"><br>
+  <sub>Cada exercício de calistenia e do aquecimento mostra o movimento, o passo a passo e o erro mais comum.</sub>
 </p>
 
 ## 🤝 Reconhecimento de jogador
@@ -79,7 +81,7 @@ O código vale 5 minutos, funciona sem internet e **nada do outro jogador fica s
 
 ## 📥 Como instalar
 
-1. No celular, baixe o [**Despertar-2.5.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.5.apk).
+1. No celular, baixe o [**Despertar-2.6.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.6.apk).
 2. Abra o arquivo e, se o Android pedir, permita instalar apps dessa fonte.
 3. Preencha seus dados e aceite o chamado.
 
