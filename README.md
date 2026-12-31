@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.3.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_3.3-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 3.3"></a>
+  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.4.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_3.4-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 3.4"></a>
   <img src="https://img.shields.io/badge/Android-10_ou_mais_novo-7FD4FF?style=for-the-badge&labelColor=0A1428" alt="Android 10 ou mais novo">
   <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-C08BFF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A1428" alt="Kotlin e Jetpack Compose">
 </p>
@@ -17,7 +17,7 @@
 
 ## ⚔️ Ranks
 
-Todo mundo começa no **E**, com 0 XP. Até o S, o que conta é constância. Depois do S, só a força abre o SS e o SSS.
+Todo mundo começa no **E**, com 0 XP. O que conta é constância.
 
 <table align="center">
   <tr align="center">
@@ -26,18 +26,11 @@ Todo mundo começa no **E**, com 0 XP. Até o S, o que conta é constância. Dep
     <td><img src="imagens/rank-b.png" width="96" alt="Rank B"></td>
     <td><img src="imagens/rank-a.png" width="96" alt="Rank A"></td>
     <td><img src="imagens/rank-s.png" width="96" alt="Rank S"></td>
-    <td><img src="imagens/rank-ss.png" width="96" alt="Rank SS"></td>
-    <td><img src="imagens/rank-sss.png" width="96" alt="Rank SSS"></td>
   </tr>
   <tr align="center">
-    <td>4.000 XP</td><td>12.000 XP</td><td>26.000 XP</td><td>50.000 XP</td><td>85.000 XP</td><td>Força</td><td>Força</td>
+    <td>4.000 XP</td><td>12.000 XP</td><td>26.000 XP</td><td>50.000 XP</td><td>85.000 XP</td>
   </tr>
 </table>
-
-| Carga máxima, em vezes o peso do corpo | Supino | Agachamento | Terra |
-|:--|:-:|:-:|:-:|
-| **SS** | 1,5× | 2× | 2,5× |
-| **SSS** | 2× | 2,5× | 3× |
 
 <p align="center">
   <img src="imagens/subida-de-rank.gif" alt="Animações de subida para os ranks D, A e S" width="640"><br>
@@ -98,7 +91,7 @@ O código vale 5 minutos, funciona sem internet e **nada do outro jogador fica s
 
 ## 📥 Como instalar
 
-1. No celular, baixe o [**Despertar-3.3.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.3.apk).
+1. No celular, baixe o [**Despertar-3.4.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.4.apk).
 2. Abra o arquivo e, se o Android pedir, permita instalar apps dessa fonte.
 3. Preencha seus dados e aceite o chamado.
 
