@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.9.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_2.9-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 2.9"></a>
+  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.0.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_3.0-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 3.0"></a>
   <img src="https://img.shields.io/badge/Android-10_ou_mais_novo-7FD4FF?style=for-the-badge&labelColor=0A1428" alt="Android 10 ou mais novo">
   <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-C08BFF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A1428" alt="Kotlin e Jetpack Compose">
 </p>
@@ -68,7 +68,6 @@ Todo mundo começa no **E**, com 0 XP. Até o S, o que conta é constância. Dep
 - 🧠 **Estudo** com cronômetro que percebe quando você sai do app.
 - 💧 **Água, sono, passos e cardio,** com dados do Samsung Health pelo Health Connect.
 - 🔔 **Lembrete de água com um toque:** some 250 ml direto na notificação, sem abrir o app.
-- 🟣 **Aura roxa** depois de 100 dias sem falta.
 
 <p align="center">
   <img src="imagens/calistenia.gif" alt="Doze exercícios de calistenia animados, como pistol, muscle-up e dragon flag" width="560"><br>
@@ -96,7 +95,7 @@ O código vale 5 minutos, funciona sem internet e **nada do outro jogador fica s
 
 ## 📥 Como instalar
 
-1. No celular, baixe o [**Despertar-2.9.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.9.apk).
+1. No celular, baixe o [**Despertar-3.0.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.0.apk).
 2. Abra o arquivo e, se o Android pedir, permita instalar apps dessa fonte.
 3. Preencha seus dados e aceite o chamado.
 
