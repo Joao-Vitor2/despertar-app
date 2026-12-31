@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.6.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_2.6-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 2.6"></a>
+  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.7.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_2.7-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 2.7"></a>
   <img src="https://img.shields.io/badge/Android-10_ou_mais_novo-7FD4FF?style=for-the-badge&labelColor=0A1428" alt="Android 10 ou mais novo">
   <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-C08BFF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A1428" alt="Kotlin e Jetpack Compose">
 </p>
@@ -59,10 +59,10 @@ Todo mundo começa no **E**, com 0 XP. Até o S, o que conta é constância. Dep
 </table>
 
 - 🎯 **Missão do dia** com tempo restante até a meia-noite. Perder um treino zera a sequência e custa XP.
-- 🏋️ **Plano sob medida** para seu objetivo, sua ênfase e seus dias, com 264 exercícios.
+- 🏋️ **Plano sob medida** para seu objetivo, sua ênfase e seus dias, com 269 exercícios.
 - 📈 **Progressão automática:** o app sugere a carga da próxima vez e calcula o descanso.
 - 🔄 **Treino novo quando satura:** depois de 30 treinos, ele oferece três planos diferentes.
-- 🤸 **Calistenia:** 50 exercícios com o peso do corpo, da flexão aberta ao muscle-up, para treinar em casa.
+- 🤸 **Calistenia:** 55 exercícios com o peso do corpo, da flexão aberta ao muscle-up, para treinar em casa.
 - 🔥 **Aquecimento de cada treino,** com o movimento animado.
 - 🧠 **Estudo** com cronômetro que percebe quando você sai do app.
 - 💧 **Água, sono, passos e cardio,** com dados do Samsung Health pelo Health Connect.
@@ -73,6 +73,19 @@ Todo mundo começa no **E**, com 0 XP. Até o S, o que conta é constância. Dep
   <sub>Cada exercício de calistenia e do aquecimento mostra o movimento, o passo a passo e o erro mais comum.</sub>
 </p>
 
+## 🌌 Trilhas de habilidade
+
+<img src="imagens/trilhas.png" alt="Tela das trilhas de habilidade" width="230" align="right">
+
+São **7 trilhas** e **28 habilidades** de calistenia. Domine um movimento para chegar ao próximo.
+
+- Cada habilidade dá XP **uma única vez**, de 150 a 1.000, conforme a dificuldade.
+- A última de cada trilha é **secreta**: aparece como `???` até você dominar a anterior.
+- Dominar uma secreta libera um título exclusivo e uma animação própria.
+- No reconhecimento de jogador, seus amigos veem até onde você chegou.
+
+<br clear="right">
+
 ## 🤝 Reconhecimento de jogador
 
 Encontrou um amigo que também usa? Um mostra o QR code, o outro escaneia, e o app compara rank, atributos, cargas e volume por músculo, no total e em relação ao peso do corpo.
@@ -81,7 +94,7 @@ O código vale 5 minutos, funciona sem internet e **nada do outro jogador fica s
 
 ## 📥 Como instalar
 
-1. No celular, baixe o [**Despertar-2.6.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.6.apk).
+1. No celular, baixe o [**Despertar-2.7.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.7.apk).
 2. Abra o arquivo e, se o Android pedir, permita instalar apps dessa fonte.
 3. Preencha seus dados e aceite o chamado.
 
