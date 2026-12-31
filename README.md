@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.7.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_2.7-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 2.7"></a>
+  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.8.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_2.8-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 2.8"></a>
   <img src="https://img.shields.io/badge/Android-10_ou_mais_novo-7FD4FF?style=for-the-badge&labelColor=0A1428" alt="Android 10 ou mais novo">
   <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-C08BFF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A1428" alt="Kotlin e Jetpack Compose">
 </p>
@@ -58,7 +58,8 @@ Todo mundo começa no **E**, com 0 XP. Até o S, o que conta é constância. Dep
   </tr>
 </table>
 
-- 🎯 **Missão do dia** com tempo restante até a meia-noite. Perder um treino zera a sequência e custa XP.
+- 🎯 **Missão do dia** com tempo restante até a meia-noite.
+- 📅 **Meta semanal:** treine nos dias que quiser, de segunda a domingo. Ficar abaixo da meta zera a sequência e custa XP. Um treino extra dá bônus.
 - 🏋️ **Plano sob medida** para seu objetivo, sua ênfase e seus dias, com 269 exercícios.
 - 📈 **Progressão automática:** o app sugere a carga da próxima vez e calcula o descanso.
 - 🔄 **Treino novo quando satura:** depois de 30 treinos, ele oferece três planos diferentes.
@@ -94,7 +95,7 @@ O código vale 5 minutos, funciona sem internet e **nada do outro jogador fica s
 
 ## 📥 Como instalar
 
-1. No celular, baixe o [**Despertar-2.7.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.7.apk).
+1. No celular, baixe o [**Despertar-2.8.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-2.8.apk).
 2. Abra o arquivo e, se o Android pedir, permita instalar apps dessa fonte.
 3. Preencha seus dados e aceite o chamado.
 
