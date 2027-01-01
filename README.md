@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.8.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_3.8-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 3.8"></a>
+  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.9.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_3.9-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 3.9"></a>
   <img src="https://img.shields.io/badge/Android-10_ou_mais_novo-7FD4FF?style=for-the-badge&labelColor=0A1428" alt="Android 10 ou mais novo">
   <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-C08BFF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A1428" alt="Kotlin e Jetpack Compose">
 </p>
@@ -62,6 +62,7 @@ Todo mundo começa no **E**, com 0 XP. O que conta é constância.
 - 🎬 **Exercícios animados:** todos os 269 exercícios mostram o movimento, com o músculo trabalhado em destaque.
 - 🔥 **Aquecimento de cada treino,** com o movimento animado.
 - 🧠 **Estudo** com cronômetro que percebe quando você sai do app.
+- 🏃 **Cardio do seu jeito:** corrida, bicicleta, luta, corda, esportes e mais. Cronômetro livre, com meta, rounds ou tiros, e histórico com recordes.
 - 💧 **Água, sono, passos e cardio,** com dados do Samsung Health pelo Health Connect.
 - 🔔 **Lembrete de água com um toque:** some o seu copo direto na notificação, sem abrir o app.
 
@@ -91,7 +92,7 @@ O código vale 5 minutos, funciona sem internet e **nada do outro jogador fica s
 
 ## 📥 Como instalar
 
-1. No celular, baixe o [**Despertar-3.8.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.8.apk).
+1. No celular, baixe o [**Despertar-3.9.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.9.apk).
 2. Abra o arquivo e, se o Android pedir, permita instalar apps dessa fonte.
 3. Preencha seus dados e aceite o chamado.
 
