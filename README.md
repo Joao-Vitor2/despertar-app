@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.6.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_3.6-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 3.6"></a>
+  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.7.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_3.7-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 3.7"></a>
   <img src="https://img.shields.io/badge/Android-10_ou_mais_novo-7FD4FF?style=for-the-badge&labelColor=0A1428" alt="Android 10 ou mais novo">
   <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-C08BFF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A1428" alt="Kotlin e Jetpack Compose">
 </p>
@@ -59,7 +59,7 @@ Todo mundo começa no **E**, com 0 XP. O que conta é constância.
 - 📊 **Resumo da semana** todo domingo à noite: XP, volume, recordes e o que melhorou.
 - 🔄 **Treino novo quando satura:** depois de 30 treinos, ele oferece três planos diferentes.
 - 🤸 **Calistenia:** 55 exercícios com o peso do corpo, da flexão aberta ao muscle-up, para treinar em casa.
-- 🎬 **Exercícios animados:** toda a calistenia e quase toda a parte de cima do corpo já mostram o movimento. Os outros grupos estão chegando.
+- 🎬 **Exercícios animados:** mais de 220 exercícios já mostram o movimento, com o músculo trabalhado em destaque. Faltam só posterior, abdômen e antebraço.
 - 🔥 **Aquecimento de cada treino,** com o movimento animado.
 - 🧠 **Estudo** com cronômetro que percebe quando você sai do app.
 - 💧 **Água, sono, passos e cardio,** com dados do Samsung Health pelo Health Connect.
@@ -91,7 +91,7 @@ O código vale 5 minutos, funciona sem internet e **nada do outro jogador fica s
 
 ## 📥 Como instalar
 
-1. No celular, baixe o [**Despertar-3.6.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.6.apk).
+1. No celular, baixe o [**Despertar-3.7.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-3.7.apk).
 2. Abra o arquivo e, se o Android pedir, permita instalar apps dessa fonte.
 3. Preencha seus dados e aceite o chamado.
 
