@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-4.1.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_4.1-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 4.1"></a>
+  <a href="https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-4.2.apk"><img src="https://img.shields.io/badge/Baixar-vers%C3%A3o_4.2-3FA9FF?style=for-the-badge&logo=android&logoColor=white&labelColor=0A1428" alt="Baixar a versão 4.2"></a>
   <img src="https://img.shields.io/badge/Android-10_ou_mais_novo-7FD4FF?style=for-the-badge&labelColor=0A1428" alt="Android 10 ou mais novo">
   <img src="https://img.shields.io/badge/Kotlin-Jetpack_Compose-C08BFF?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=0A1428" alt="Kotlin e Jetpack Compose">
 </p>
@@ -53,13 +53,14 @@ Todo mundo começa no **E**, com 0 XP. O que conta é constância.
 
 - 🎯 **Missão do dia** com tempo restante até a meia-noite.
 - 📅 **Meta semanal:** treine nos dias que quiser, de segunda a domingo. Ficar abaixo da meta zera a sequência e custa XP. Um treino extra dá bônus.
-- 🏋️ **Plano sob medida** para seu objetivo, sua ênfase e seus dias, com 269 exercícios.
+- 🏋️ **Plano sob medida** para seu objetivo, sua ênfase e seus dias, com 291 exercícios.
 - 📈 **Progressão automática:** o app sugere a carga da próxima vez e calcula o descanso.
 - ⏱️ **Cronômetro nas séries de tempo,** como prancha: inicie, pare e o valor entra sozinho.
 - 📊 **Resumo da semana** todo domingo à noite: XP, volume, recordes e o que melhorou.
 - 🔄 **Treino novo quando satura:** depois de 30 treinos, ele oferece três planos diferentes.
 - 🤸 **Calistenia:** 55 exercícios com o peso do corpo, da flexão aberta ao muscle-up, para treinar em casa.
-- 🎬 **Exercícios animados:** todos os 269 exercícios mostram o movimento, com o músculo trabalhado em destaque.
+- 🎬 **Exercícios animados:** todos os 291 exercícios mostram o movimento, com o músculo trabalhado em destaque.
+- 🥋 **Fortalecimento:** 22 exercícios de pescoço, mãos, ossos, bases de kung fu e movimentos de luta, com avisos de segurança.
 - 🔥 **Aquecimento de cada treino,** com o movimento animado.
 - 🧠 **Estudo** com cronômetro que percebe quando você sai do app.
 - 🏃 **Cardio do seu jeito:** corrida, bicicleta, luta, corda, esportes e mais. Cronômetro livre, com meta, rounds ou tiros, e histórico com recordes.
@@ -78,7 +79,7 @@ Todo mundo começa no **E**, com 0 XP. O que conta é constância.
 
 São **7 trilhas** e **28 habilidades** de calistenia. Domine um movimento para chegar ao próximo.
 
-- Cada habilidade dá XP **uma única vez**, de 150 a 1.000, conforme a dificuldade.
+- Cada habilidade dá XP **uma única vez**, de 75 a 500, conforme a dificuldade.
 - A última de cada trilha é **secreta**: aparece como `???` até você dominar a anterior.
 - Dominar uma secreta libera um título exclusivo e uma animação própria.
 - No reconhecimento de jogador, seus amigos veem até onde você chegou.
@@ -93,7 +94,7 @@ O código vale 5 minutos, funciona sem internet e **nada do outro jogador fica s
 
 ## 📥 Como instalar
 
-1. No celular, baixe o [**Despertar-4.1.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-4.1.apk).
+1. No celular, baixe o [**Despertar-4.2.apk**](https://github.com/Joao-Vitor2/despertar-app/raw/HEAD/Despertar-4.2.apk).
 2. Abra o arquivo e, se o Android pedir, permita instalar apps dessa fonte.
 3. Preencha seus dados e aceite o chamado.
 
